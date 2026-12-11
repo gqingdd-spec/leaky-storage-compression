@@ -1,0 +1,199 @@
+{
+  "toolchain": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "mathlib": "v4.8.0",
+  "modules": [
+    {
+      "file": "Trajectory.lean",
+      "sha256": "0b473bef1af60d77ad8d4499db4d772bc9cff070f04238428ea59f54487c25ff",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-o",
+        ".lake/build/lib/Trajectory.olean",
+        "Trajectory.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'StorageTrajectory.split_inventory' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageTrajectory.adjacent_trajectory_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageTrajectory.adjacent_exchange_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageTrajectory.clip_capacity_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageTrajectory.merge_adjacent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "forbiddenTokens": []
+    },
+    {
+      "file": "Minimum.lean",
+      "sha256": "9b8815384e69bc5e13397b714537e9f1f876040f654528d35b1201b41657adc5",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-o",
+        ".lake/build/lib/Minimum.olean",
+        "Minimum.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'StorageMinimum.greedy_exact' depends on axioms: [Quot.sound, propext]\n'StorageMinimum.minimum_run_formula' depends on axioms: [Quot.sound, propext, Classical.choice]\n'StorageMinimum.fixed_fleet_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageMinimum.fixed_fleet_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageMinimum.weighted_minimum' depends on axioms: [propext, Quot.sound, Classical.choice]\n",
+      "stderr": "",
+      "forbiddenTokens": []
+    },
+    {
+      "file": "Identifiability.lean",
+      "sha256": "b9890652f3879f47727746346cf36cea7d7598707dca67178d7a01d60d2382ab",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-o",
+        ".lake/build/lib/Identifiability.olean",
+        "Identifiability.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'StorageIdentification.recover_fleet_weights' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageIdentification.equivalent_fleet_decomposes_weights' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageIdentification.one_device_adjacent_samples' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageIdentification.peak_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageIdentification.peak_isGreatest' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageIdentification.sample_difference' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageIdentification.tail_difference' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageIdentification.equal_inputs_identify_weights' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "forbiddenTokens": []
+    },
+    {
+      "file": "Critical.lean",
+      "sha256": "8781fa7aa9955f4d056dd567ffd71a07fd998dac279e8ed174baeb61bc0e2479",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-o",
+        ".lake/build/lib/Critical.olean",
+        "Critical.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'StorageCritical.active_at_knots' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageCritical.conjectureSeven' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "forbiddenTokens": []
+    },
+    {
+      "file": "Reset.lean",
+      "sha256": "1d474d9335678c60678d4f1c4fe9556a23f4fd27e7cb3eca4ad28f20eff6ee36",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-o",
+        ".lake/build/lib/Reset.olean",
+        "Reset.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'StorageReset.pairs_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageReset.positive_initial_ports_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageReset.erase_initial_inventory' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "forbiddenTokens": []
+    },
+    {
+      "file": "LowerBound.lean",
+      "sha256": "7472b84256b23785d348d1c1fdaaf5d848d96423d7651017f75a2f0eaa7dca1b",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-o",
+        ".lake/build/lib/LowerBound.olean",
+        "LowerBound.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'StorageLowerBound.arbitrary_initial_run_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageLowerBound.sharp_arbitrary_initial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageLowerBound.trajectory_run_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageLowerBound.sharp_fleet' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "forbiddenTokens": []
+    },
+    {
+      "file": "Fleet.lean",
+      "sha256": "4011701053bfff322c72cb99bcd2c2a4cf2d1776b064bd0a2ad194ddeb44a8c3",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-o",
+        ".lake/build/lib/Fleet.olean",
+        "Fleet.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'StorageFleet.source_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageFleet.compiled_inputs_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageFleet.realize_local_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "forbiddenTokens": []
+    },
+    {
+      "file": "GreedyMatrix.lean",
+      "sha256": "d99cc0eb5597f0aff7984717563d4973eda63ce97cd9f4bdbf2a91f11d527140",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-o",
+        ".lake/build/lib/GreedyMatrix.olean",
+        "GreedyMatrix.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'StorageMinimum.greedyWeights_spec' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageMinimum.greedy_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "forbiddenTokens": []
+    },
+    {
+      "file": "Search.lean",
+      "sha256": "88f0c0544e788dc6243ebc011a35e5a231bbfdc9ed63c65a91c55bcb6e428ed7",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-o",
+        ".lake/build/lib/Search.olean",
+        "Search.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'StorageSearch.bisect_correct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageSearch.bisect_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageSearch.storage_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "forbiddenTokens": []
+    },
+    {
+      "file": "FastWeights.lean",
+      "sha256": "f23957004d2f3bf8d6cbcbf0af24247c7598bed0042ae9d96b578cb9d4f2c181",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-o",
+        ".lake/build/lib/FastWeights.olean",
+        "FastWeights.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'StorageFast.locate_spec' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageFast.locate_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageFast.fast_row_correct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageFast.weights_recover' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "forbiddenTokens": []
+    },
+    {
+      "file": "GreedyFleet.lean",
+      "sha256": "42f0947752ce958fa8f92bc1911c7fc70bdb268fdb0885358d14ebff0078b1e0",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-o",
+        ".lake/build/lib/GreedyFleet.olean",
+        "GreedyFleet.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'StorageFleet.compiledFleet_length' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageFleet.compiledFleet_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageFleet.compiledFleet_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "forbiddenTokens": []
+    },
+    {
+      "file": "StorageTheorem.lean",
+      "sha256": "588f30d242bd626179b677662c5ba23c9490a21c3355bc27afd047fe1f578647",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-o",
+        ".lake/build/lib/StorageTheorem.olean",
+        "StorageTheorem.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'StorageTheorem.instance_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageTheorem.minimum_formula' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageTheorem.compress_correct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageTheorem.sharp_worst_case' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StorageTheorem.dispatch_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "forbiddenTokens": []
+    }
+  ],
+  "passed": true
+}
